@@ -8,4 +8,4 @@ Jumblur, is a blog style social media sharing website, designed for a variety of
 
 Minimum Features required for a minimum viable product, MVP.
 
-**# [Datatbase Schema]()**
+**# [Datatbase Schema](https://github.com/TylerRuby0821/Authenticate-Me/wiki/Database-Schema)**
