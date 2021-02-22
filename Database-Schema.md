@@ -1,1 +1,6 @@
-Welcome to the Authenticate-Me wiki!
+Schema for PostgresQL using Sequelize ORM
+
+
+***
+
+W.I.P
