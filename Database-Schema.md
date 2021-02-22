@@ -54,7 +54,6 @@ Schema for PostgresQL using Sequelize ORM
 | column name   | data type | details
 |---------------|-----------|----------|
 |id	        | integer   |not null, primary key
-
 |userId         | integer   |not null, indexed, foreign key
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
