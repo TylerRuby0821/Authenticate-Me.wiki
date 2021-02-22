@@ -27,6 +27,7 @@ Schema for PostgresQL using Sequelize ORM
 |id	        | integer   |not null, primary key
 |content        | string    |not null
 |userId         | integer   |not null, indexed, foreign key
+|blogId         | integer   |not null, indexed, foreign key
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
 
@@ -35,6 +36,7 @@ Schema for PostgresQL using Sequelize ORM
 * Sequelize belongsTo Users association
 * Sequelize hasMany Likes association
 * Sequelize belongsToMany Users through Likes as LikedUsers association
+* Sequelize belongsTo Blogs association
 
 # Likes
 | column name   | data type | details
@@ -64,3 +66,14 @@ Schema for PostgresQL using Sequelize ORM
 * followedUser references Users table
 * Sequelize belongsTo Users association
 
+# Blogs
+| column name   | data type | details
+|---------------|-----------|----------|
+|id	        | integer   |not null, primary key
+|userId         | integer   |not null, indexed, foreign key
+|createdAt	| datetime  |not null
+|updatedAt	| datetime  |not null
+
+* userId references Users table
+* Sequelize belongsTo User association
+* Sequelize hasMany Posts association
