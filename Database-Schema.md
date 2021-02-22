@@ -19,6 +19,7 @@ Schema for PostgresQL using Sequelize ORM
 * Sequelize hasMany Posts association
 * Sequelize hasMany Likes association
 * Sequelize belongsToMany Posts through Likes as LikedPosts association
+* Sequelize hasMany Follows association
 
 # Posts
 | column name   | data type | details
@@ -55,5 +56,11 @@ Schema for PostgresQL using Sequelize ORM
 |---------------|-----------|----------|
 |id	        | integer   |not null, primary key
 |userId         | integer   |not null, indexed, foreign key
+|followedUser   | integer   |not null, indexed, foreign key
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
+
+* userId references Users table
+* followedUser references Users table
+* Sequelize belongsTo Users association
+
