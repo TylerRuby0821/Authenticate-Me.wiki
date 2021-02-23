@@ -10,7 +10,6 @@ Schema for PostgresQL using Sequelize ORM
 |username       | string    |not null, indexed, unique
 |email	        | string    |not null, indexed, unique
 |hashedPassword | string    |not null
-|blogName       | string    |not null, unique
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
 
